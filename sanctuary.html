@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sanctuary: Immersive Real Estate Metaverse — Case Study · Arshad Badarudheen</title>
+  <meta name="description" content="Case study: turning architects' files into photoreal, walkable homes in Unreal Engine 5 for Sanctuary's interactive real estate metaverse, using an AI-assisted workflow with Claude Code.">
+  <meta property="og:title" content="Sanctuary: Immersive Real Estate Metaverse — Case Study">
+  <meta property="og:image" content="assets/img/sanctuary/air_living.jpg">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0d'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23d9b38c'%3EA%3C/text%3E%3C/svg%3E">
+</head>
+<body class="cs-page">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Arshad Badarudheen<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#work">Work</a>
+      <a class="active" href="sanctuary.html">Metaverse Project</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm nav-cta" href="mailto:arshadbadar02@gmail.com">Get in touch</a>
+    <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="cs-hero">
+    <div class="wrap">
+      <p class="eyebrow reveal">Case study · Unreal Engine 5 · 2026</p>
+      <h1 class="h-display reveal">Sanctuary: Immersive Real Estate <em>Metaverse</em></h1>
+      <p class="lead reveal">An interactive 3D version of a residential community in Dripping Springs, Texas, while it is still being built. Buyers can choose a lot, a home and a design theme, then walk through their future home in real time.</p>
+      <dl class="cs-facts reveal">
+        <div><dt>Client</dt><dd>Sanctuary</dd></div>
+        <div><dt>My role</dt><dd>Interior refinement, realism &amp; AI workflow</dd></div>
+        <div><dt>Engine</dt><dd>Unreal Engine 5 (Lumen)</dd></div>
+        <div><dt>Workflow</dt><dd>AI-assisted, orchestrated with Claude Code</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="wrap reveal">
+    <figure class="cs-cover" data-zoom="assets/img/sanctuary/air_living.jpg">
+      <img src="assets/img/sanctuary/air_living.jpg" alt="Living room with arched glass doors, Air theme, rendered in real time in Unreal Engine 5">
+    </figure>
+  </div>
+
+  <!-- 01 INTRO -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">01</span><h2>The project</h2></div>
+      <div class="cs-body reveal">
+        <p><strong>Sanctuary is a residential community still under construction.</strong> Its buyers can't walk through homes that don't exist yet. So the team set out to build a digital version of the whole community: the site, the lots, and every home type, explorable in real time.</p>
+        <p>The objective: let a buyer pick a lot, a home and one of three interior design themes (<strong>Air, Water and Earth</strong>), and experience the result as if they were standing in it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 CHALLENGE -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">02</span><h2>The challenge</h2></div>
+      <div class="cs-body reveal">
+        <p>The project had to translate a mix of source material into one believable environment: <strong>architectural renders, topographical and Propeller survey data, interior blueprints</strong>, plus the specified materials, furniture and fixtures.</p>
+        <p>For the homes, the starting point was the architects' Revit exports. They were built for drawings, not for walking through:</p>
+        <ul class="list">
+          <li>Stone, plaster and travertine were flat colour placeholders.</li>
+          <li>Architect fixtures sat underneath the interior designers' furniture, so many rooms had two of everything.</li>
+          <li>Doors hid duplicate panels that showed through as jagged black patches.</li>
+          <li>Every home had to drop into the main project on the right lot, facing the right way, with nothing missing.</li>
+        </ul>
+        <figure class="figure">
+          <img src="assets/img/sanctuary/before_after_sm.jpg" data-zoom="assets/img/sanctuary/before_after.jpg" alt="Before: raw architect import. After: refined interior in the Air theme." loading="lazy">
+          <figcaption>Left: the raw architect import. Right: the refined home, Air theme.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 ROLE -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">03</span><h2>My role</h2></div>
+      <div class="cs-body reveal">
+        <p>I worked as part of a small team. Colleagues built the site, terrain, landscaping and the lot selector. <strong>My part was the homes</strong>: making them look and feel like the real thing inside and out, then handing them back ready to drop into the main project.</p>
+        <ul class="list">
+          <li><strong>AI-assisted Unreal Engine development</strong>: I directed the work and made the creative and quality calls. Claude Code wrote and ran the Python automation inside Unreal.</li>
+          <li><strong>Interior environment refinement</strong>: room by room, checked against the interior design renders.</li>
+          <li><strong>Architectural visualisation</strong>: exterior stone, cladding and finishes.</li>
+          <li><strong>Material &amp; furniture accuracy</strong>: removing duplicates and placeholders, fixing finishes.</li>
+          <li><strong>Lighting &amp; realism</strong>: daylight, interior fill light and render quality.</li>
+          <li><strong>Workflow orchestration with Claude Code</strong>: automated checks, batch renders and packaging.</li>
+        </ul>
+        <p style="margin-top:24px">I'm not a traditional Unreal Engine programmer. This project shows how a creative lead can direct AI tools to deliver technical 3D work at a professional standard.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 PROCESS -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">04</span><h2>Development process</h2></div>
+      <div class="cs-body reveal">
+        <p>Every step ran through the same loop: <strong>I set the goal and judged the result; Claude Code wrote the scripts, ran them in Unreal and reported back</strong>. Then we checked the result on screen before moving on.</p>
+        <ol class="steps">
+          <li><div><b>Import &amp; audit</b>Brought each home into Unreal Engine 5 and listed every mesh, material and placeholder.</div></li>
+          <li><div><b>Make it walkable</b>First-person controls, collision on walls, floors and stairs, and 55 doors that swing or slide open.</div></li>
+          <li><div><b>Refine</b>Real stone, plaster, oak and brass; duplicate architect fixtures removed; dark rooms given soft fill light.</div></li>
+          <li><div><b>Three themes</b>Built Air, Water and Earth versions of every room, switchable live.</div></li>
+          <li><div><b>Automated checks</b>Scripts test every home before handoff (missing materials, stray objects, lighting rules), then place it on its real lots in a blank project.</div></li>
+          <li><div><b>Review loop</b>4K stills of every room in every theme, reviewed and fixed down to the details.</div></li>
+        </ol>
+        <figure class="figure">
+          <img src="assets/img/sanctuary/qa_takes.jpg" data-zoom="assets/img/sanctuary/qa_takes.jpg" alt="Three renders of the same bedroom: two noisy, one clean" loading="lazy">
+          <figcaption>Render quality control: the same shot rendered three times. A script measures brightness and grain and automatically drops the noisy takes (left and right).</figcaption>
+        </figure>
+        <div class="numbers">
+          <div><b>3</b><span>Design themes, switchable live</span></div>
+          <div><b>55</b><span>Working doors per home</span></div>
+          <div><b>49</b><span>Duplicate fixtures removed</span></div>
+          <div><b>4</b><span>Real lots tested for placement</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 RESULT -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cs-block">
+        <div class="label reveal"><span class="num">05</span><h2>The completed environment</h2></div>
+        <div class="cs-body reveal">
+          <p>The first home type is finished in all three themes: walkable, with working doors, real materials and tuned daylight. All images are real-time renders from Unreal Engine 5.</p>
+        </div>
+      </div>
+      <div class="gallery">
+        <figure class="g-wide reveal" data-zoom="assets/img/sanctuary/themes_air_earth_water_kitchen.jpg"><img src="assets/img/sanctuary/themes_air_earth_water_kitchen.jpg" alt="The same kitchen in the Air, Earth and Water themes" loading="lazy" style="aspect-ratio:auto"><figcaption>One kitchen, three themes: Air · Earth · Water</figcaption></figure>
+        <figure class="g-half reveal" data-zoom="assets/img/sanctuary/air_kitchen_wide.jpg"><img src="assets/img/sanctuary/air_kitchen_wide_sm.jpg" alt="Open-plan kitchen and stair, Air theme" loading="lazy"><figcaption>Kitchen · Air</figcaption></figure>
+        <figure class="g-half reveal" data-zoom="assets/img/sanctuary/water_kitchen.jpg"><img src="assets/img/sanctuary/water_kitchen_sm.jpg" alt="Kitchen with dark marble island, Water theme" loading="lazy"><figcaption>Kitchen · Water</figcaption></figure>
+        <figure class="g-wide reveal" data-zoom="assets/img/sanctuary/earth_dining.jpg"><img src="assets/img/sanctuary/earth_dining.jpg" alt="Dining room with long paper pendant, Earth theme" loading="lazy"><figcaption>Dining · Earth</figcaption></figure>
+        <figure class="g-third reveal" data-zoom="assets/img/sanctuary/air_primary_bedroom.jpg"><img src="assets/img/sanctuary/air_primary_bedroom_sm.jpg" alt="Primary bedroom with bench and curtains, Air theme" loading="lazy"><figcaption>Primary bedroom · Air</figcaption></figure>
+        <figure class="g-third reveal" data-zoom="assets/img/sanctuary/water_bedroom.jpg"><img src="assets/img/sanctuary/water_bedroom_sm.jpg" alt="Bedroom with wave artwork, Water theme" loading="lazy"><figcaption>Bedroom · Water</figcaption></figure>
+        <figure class="g-third reveal" data-zoom="assets/img/sanctuary/air_primary_bath.jpg"><img src="assets/img/sanctuary/air_primary_bath_sm.jpg" alt="Primary bathroom with freestanding tub and brass fittings, Air theme" loading="lazy"><figcaption>Primary bath · Air</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 FUTURE -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">06</span><h2>Future vision</h2></div>
+      <div class="cs-body reveal">
+        <p>The goal is a single interactive experience where potential buyers explore the whole community and every home before construction is complete.</p>
+        <div class="status">
+          <div class="done">
+            <h4>Completed</h4>
+            <ul>
+              <li>First home type refined in Air, Water and Earth</li>
+              <li>Walkable interiors with working doors</li>
+              <li>Automated quality checks and lot-placement tests</li>
+              <li>Handed over for the main project</li>
+            </ul>
+          </div>
+          <div class="next">
+            <h4>Planned</h4>
+            <ul>
+              <li>The remaining home types</li>
+              <li>Design tiers within each theme</li>
+              <li>Full community walkthrough for buyers</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 CREDITS -->
+  <section class="section">
+    <div class="wrap cs-block">
+      <div class="label reveal"><span class="num">07</span><h2>Credits</h2></div>
+      <div class="cs-body reveal">
+        <dl class="credits">
+          <div><dt>My role</dt><dd>Home interiors &amp; exteriors: refinement, realism, AI workflow</dd></div>
+          <div><dt>Team</dt><dd>Site, terrain, lighting and lot selector by the Sanctuary 3D team</dd></div>
+          <div><dt>Technology</dt><dd>Unreal Engine 5 (Lumen), Datasmith, Revit source models, Python, Claude Code</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap next-up reveal">
+      <div>
+        <p class="eyebrow">Next</p>
+        <h2 class="h-section" style="margin:0">See my AI video <em>work</em></h2>
+      </div>
+      <div class="hero-actions" style="margin:0">
+        <a class="btn btn-primary" href="index.html#work">View work <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="mailto:arshadbadar02@gmail.com">Get in touch</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Arshad Badarudheen</span>
+    <a href="index.html">← Back to portfolio</a>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
